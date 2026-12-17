@@ -1,0 +1,40 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyOS MFA Atomic Service for managing TOTP/HOTP two-factor authentication codes"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "极简MFA main entry"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "极简MFA"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "极简MFA 卡片"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "Display selected MFA verification codes on Minus-One Screen and Home Screen"
+    },
+    {
+      "name": "widget_2x4_display_name",
+      "value": "极简MFA 快捷卡 (2×4)"
+    },
+    {
+      "name": "widget_2x4_desc",
+      "value": "在负一屏/桌面展示最多 2 个常用 MFA 动态密码，支持一键刷新"
+    },
+    {
+      "name": "widget_4x4_display_name",
+      "value": "极简MFA 多账号卡 (4×4)"
+    },
+    {
+      "name": "widget_4x4_desc",
+      "value": "在负一屏/桌面展示最多 4 个常用 MFA 动态密码，支持一键刷新"
+    }
+  ]
+}

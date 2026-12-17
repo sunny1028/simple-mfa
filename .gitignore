@@ -1,0 +1,26 @@
+# HarmonyOS / DevEco Studio / Hvigor build & IDE artifacts
+.hvigor/
+.idea/
+.appanalyzer/
+.cxx/
+.preview/
+oh_modules/
+node_modules/
+build/
+entry/build/
+entry/oh_modules/
+local.properties
+*.log
+*.hap
+*.hsp
+*.app
+*.har
+
+# Local MFA backups (never commit personal secrets)
+mfa_20*
+*backup*.json
+*backup*.txt
+
+# OS files
+.DS_Store
+Thumbs.db

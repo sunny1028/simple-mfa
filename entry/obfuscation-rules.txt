@@ -1,0 +1,5 @@
+# Obfuscation rules for HarmonyOS MFA Atomic Service
+-enable-property-obfuscation
+-enable-toplevel-obfuscation
+-enable-filename-obfuscation
+-enable-export-obfuscation

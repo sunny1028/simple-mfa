@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "description": "HarmonyOS NEXT Native MFA Atomic Service (API 12+)",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.19"
+  }
+}
